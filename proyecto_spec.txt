@@ -1,0 +1,473 @@
+PROYECTO EJECUTIVO
+Aplicación de Movilidad Inteligente en Tiempo Real
+1. Resumen Ejecutivo
+El presente proyecto tiene como objetivo desarrollar una aplicación móvil de movilidad
+inteligente que permita a los usuarios trasladarse de un punto de origen a un destino utilizando la
+mejor ruta disponible en el menor tiempo posible, integrando información en tiempo real de las
+unidades de transporte, tiempos de espera y condiciones del tráfico.
+La solución busca mejorar la experiencia de movilidad urbana, reducir tiempos muertos, optimizar
+la toma de decisiones del usuario y generar información estratégica para operadores de transporte
+y autoridades.
+
+2. Objetivos del Proyecto
+Objetivo General
+Desarrollar e implementar una aplicación móvil que proporcione rutas óptimas y visualización en
+tiempo real de unidades de transporte para mejorar la eficiencia de movilidad de los usuarios.
+Objetivos Específicos
+
+
+Mostrar la ubicación en tiempo real de unidades de transporte.
+
+
+
+Calcular rutas óptimas basadas en tiempo estimado de llegada.
+
+
+
+Informar tiempos de espera en paradas o estaciones.
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+
+
+Integrar diferentes medios de transporte (opcional en fases posteriores).
+
+
+
+Generar analítica de movilidad para toma de decisiones estratégicas.
+
+
+
+Reducir incertidumbre del usuario durante sus traslados.
+
+3. Problema que Resuelve
+Actualmente los usuarios enfrentan:
+
+
+Incertidumbre sobre cuándo pasará una unidad.
+
+
+
+Falta de información confiable de rutas.
+
+
+
+Tiempos de espera excesivos.
+
+
+
+Desconocimiento de rutas más rápidas.
+
+
+
+Ineficiencia en el transporte público.
+
+La aplicación reduce estos problemas mediante información predictiva y en tiempo real.
+
+4. Alcance del Proyecto
+Incluye
+
+
+
+
+
+
+
+
+
+Aplicación móvil (Android e iOS)
+Plataforma de administración web
+Sistema de geolocalización de unidades
+Algoritmo de optimización de rutas
+Visualización en mapa en tiempo real
+Cálculo de tiempos estimados de llegada (ETA)
+Base de datos de rutas y paradas
+Panel de analítica
+
+No incluye (fase inicial)
+
+
+Integración con pagos electrónicos
+
+
+
+Sistemas de transporte privado
+
+
+
+Inteligencia artificial avanzada predictiva (fase futura)
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+5. Usuarios Objetivo
+Usuarios Primarios
+
+
+Personas que utilizan transporte público
+
+
+
+Estudiantes
+
+
+
+Trabajadores urbanos
+
+
+
+Turistas
+
+Usuarios Secundarios
+
+
+Empresas de transporte
+
+
+
+Gobiernos municipales
+
+
+
+Operadores de movilidad
+
+
+
+Planificadores urbanos
+
+6. Funcionalidades Principales
+Para Usuarios
+1. Registro e inicio de sesión.
+2. Selección de origen y destino.
+3. Visualización de rutas disponibles.
+4. Recomendación de la mejor ruta (menor tiempo).
+5. Mapa en tiempo real con unidades en movimiento.
+6. Tiempo estimado de llegada de la unidad.
+7. Alertas de retrasos o incidencias.
+8. Historial de viajes.
+9. Favoritos (rutas frecuentes).
+Para Administradores
+1. Gestión de rutas y paradas.
+2. Monitoreo de unidades en tiempo real.
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+3. Reportes de desempeño.
+4. Estadísticas de uso.
+5. Gestión de operadores.
+
+7. Requerimientos Funcionales
+
+
+Geolocalización GPS de unidades cada 5–10 segundos.
+
+
+
+Algoritmo de cálculo de ruta más rápida.
+
+
+
+Motor de mapas interactivo.
+
+
+
+Sistema de notificaciones push.
+
+
+
+Sincronización en tiempo real.
+
+
+
+Servidor de alta disponibilidad.
+
+8. Requerimientos No Funcionales
+
+
+Alta disponibilidad (99% uptime).
+
+
+
+Escalabilidad para miles de usuarios simultáneos.
+
+
+
+Seguridad de datos y privacidad.
+
+
+
+Bajo consumo de batería.
+
+
+
+Interfaz intuitiva.
+
+
+
+Tiempo de respuesta menor a 2 segundos.
+
+9. Arquitectura Tecnológica Propuesta
+Frontend
+
+
+Aplicación móvil híbrida o nativa.
+
+
+
+Interfaz centrada en mapas.
+
+Backend
+
+
+API REST.
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+
+
+Servidor en la nube.
+
+
+
+Motor de procesamiento de rutas.
+
+Base de Datos
+
+
+Base de datos geoespacial.
+
+
+
+Almacenamiento de historial.
+
+Geolocalización
+
+
+Dispositivos GPS en unidades o teléfonos de operadores.
+
+10. Algoritmo de Optimización de Rutas
+El sistema considerará:
+
+
+Ubicación actual del usuario.
+
+
+
+Ubicación de unidades.
+
+
+
+Velocidad promedio.
+
+
+
+Tráfico en tiempo real.
+
+
+
+Distancia.
+
+
+
+Tiempo estimado de espera.
+
+Resultado: Ruta con menor tiempo total de traslado.
+
+11. Fases del Proyecto
+Fase 1 — Análisis y Diseño (6 semanas)
+
+
+Levantamiento de información.
+
+
+
+Diseño UX/UI.
+
+
+
+Arquitectura tecnológica.
+
+
+
+Prototipo funcional.
+
+Fase 2 — Desarrollo (12 semanas)
+
+
+Programación backend.
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+
+
+Desarrollo aplicación móvil.
+
+
+
+Integración GPS.
+
+
+
+Pruebas internas.
+
+Fase 3 — Piloto (8 semanas)
+
+
+Implementación en zona piloto.
+
+
+
+Ajustes de funcionamiento.
+
+
+
+Validación con usuarios reales.
+
+Fase 4 — Implementación (6 semanas)
+
+
+Lanzamiento oficial.
+
+
+
+Capacitación operadores.
+
+
+
+Soporte inicial.
+
+12. Tiempo Total Estimado
+8 a 9 meses
+
+13. Indicadores de Éxito (KPIs)
+
+
+Número de usuarios activos.
+
+
+
+Reducción del tiempo de espera promedio.
+
+
+
+Precisión de tiempo estimado.
+
+
+
+Retención de usuarios.
+
+
+
+Número de rutas consultadas.
+
+
+
+Nivel de satisfacción del usuario.
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+14. Riesgos del Proyecto
+Riesgo
+
+Mitigación
+
+Resistencia del gobierno o permisionarios Capacitación e incentivos
+Problemas de GPS
+
+Equipos certificados
+
+Baja adopción inicial
+
+Campaña de difusión
+
+Fallas tecnológicas
+
+Infraestructura robusta
+
+Datos incorrectos
+
+Validación automática
+
+15. Beneficios Esperados
+Para Usuarios
+
+
+Menor tiempo de traslado.
+
+
+
+Certidumbre.
+
+
+
+Mejor experiencia de movilidad.
+
+
+
+Reducción de estrés.
+
+Para Permisionarios
+
+
+Optimización de rutas.
+
+
+
+Control de unidades.
+
+
+
+Información estratégica.
+
+Para Gobierno
+
+
+Datos para planeación urbana.
+
+
+
+Mejora del transporte público.
+
+
+
+Reducción de congestionamiento.
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+16. Futuras Expansiones
+
+
+Inteligencia artificial predictiva.
+
+
+
+Integración multimodal (bicicleta, taxi, metro).
+
+
+
+Pago electrónico.
+
+
+
+Rutas accesibles para discapacidad.
+
+
+
+Sistema de recompensas.
+
+17. Conclusión
+El desarrollo de esta aplicación representa una oportunidad estratégica para modernizar la
+movilidad urbana mediante tecnología, datos en tiempo real y optimización inteligente de rutas.
+El proyecto tiene alto potencial de impacto social, económico y tecnológico, pudiendo escalarse a
+múltiples ciudades y sistemas de transporte.
+
+U. de Wisconsin 208 sur, Local E Universidad Sur,
+89109 Tampico, Tamps. Tel. 833 2476565 / 833 3901651
+
+

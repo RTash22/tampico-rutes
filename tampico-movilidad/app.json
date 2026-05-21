@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Tampico Movilidad",
+    "slug": "tampico-movilidad",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#00B4D8",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tampico.movilidad",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Necesitamos tu ubicación para mostrarte las rutas más cercanas.",
+        "NSLocationAlwaysUsageDescription": "Tu ubicación se usa para el seguimiento en tiempo real de tu viaje."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#00B4D8"
+      },
+      "package": "com.tampico.movilidad",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permitir a Tampico Movilidad usar tu ubicación."
+        }
+      ]
+    ]
+  }
+}
